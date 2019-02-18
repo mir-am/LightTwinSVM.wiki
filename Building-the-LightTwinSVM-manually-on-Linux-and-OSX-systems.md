@@ -27,4 +27,37 @@ As mentioned [here](https://github.com/mir-am/LightTwinSVM#dependencies), LightT
 pip3 --version
 ``
 
-If the pip tool is not available on your system, check out its official [documentation](https://pip.pypa.io/en/stable/installing/) for the installation procedure.
+If the pip tool is not available on your system, check out its official [documentation](https://pip.pypa.io/en/stable/installing/) for the installation procedure. Moreover, it is suggested to update the pip tool to the latest version by running the following command:
+
+``
+sudo -H pip3 install --upgrade pip
+``
+
+### Step 4:
+To install all the necessary Python packages for LightTwinSVM, run the following command:
+
+``
+pip3 install -r "requirments.txt" --user
+``
+
+### Step 5: (For Linux users only)
+You need to check that **tkinter** module is available in your Python 3 distribution. Therefore, run the following command:
+
+``
+python3 -c 'import tkinter'
+``
+
+If an ImportError is shown, then you have to install tkinter package. Run the following command based on your Linux distribution:
+
+Debian-based Linux distro:
+
+``
+sudo apt-get install python3-tk
+``
+
+RPM-based Linux distro:
+
+``
+sudo yum install python3-tkinter
+``
+
