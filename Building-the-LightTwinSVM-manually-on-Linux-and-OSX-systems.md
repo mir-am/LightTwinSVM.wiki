@@ -4,6 +4,8 @@ In this page, a step-by-step guide is written for manual installation of the Lig
 
 **A note for OSX users:** Before proceeding this guide, make sure that [Apple XCode](https://developer.apple.com/xcode/) is installed on your OSX system.
 
+**Support:** If you have encountered an error or problem during the building process, please follow the support instructions [here](https://github.com/mir-am/LightTwinSVM#support) to contact the program's maintainer.
+
 ### Step 1:
 First of all, you need to make sure that Python 3.5 or newer is installed on your system. In order to do so, run the following command in the terminal:
 
@@ -106,14 +108,14 @@ sudo yum install lapack-devel blas-devel
 ``
 
 ### Step 8:
-The LightTwinSVM's extension module depends on [Armadillo](http://arma.sourceforge.net/) which is a C++ linear algebra library. Therefore, you need to clone Armadillo's repository to have its header files for compilation. Again, make sure that your working directory in terminal is "../LightTwinSVM". Now, run the follwing command to complete this step:
+The LightTwinSVM's extension module depends on [Armadillo](http://arma.sourceforge.net/) which is a C++ linear algebra library. Therefore, you need to clone Armadillo's repository to have its header files for compilation. Again, make sure that your working directory in the terminal is "../LightTwinSVM". Now, run the following command to complete this step:
 
 ``
 git clone https://github.com/mir-am/armadillo-code.git temp
 ``
 
 ### Step 9:
-To install the optimizer package for LightTwinSVM, run the one of the following commands based on your OS:
+To install the optimizer package for LightTwinSVM, run one of the following commands based on your OS:
 
 **Linux:**
 
@@ -134,4 +136,25 @@ ls ./ltsvm/optimizer/ | grep "clipdcd$(python3-config --extension-suffix)"
 ``
 
 ### Step 10:
-The "result" directory should be created for saving spreadsheets containing classification results:
+This is the last step for running the LightTwinSVM program. To complete the installation process, the "result" directory should be created for saving spreadsheets containing classification results:
+
+``
+mkdir "result"
+``
+
+To check that the program works properly, it is highly suggested to run unit tests by executing the following command (however, it is **optional** and takes several minutes.):
+
+``
+python3 -m unittest discover -s tests
+``
+
+When all the tests are finished, it is expected that the tests are passed with the "OK" message.
+
+Finally, the LightTwinSVM program can be launched by running the following command in the terminal:
+
+``
+python3 -m ltsvm
+``
+
+Moreover, a **user guide** is provided [here](https://github.com/mir-am/LightTwinSVM#user-guide) to help users employ the program for solving their classfication problems.
+ 
