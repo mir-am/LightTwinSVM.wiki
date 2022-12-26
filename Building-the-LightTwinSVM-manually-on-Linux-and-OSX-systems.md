@@ -41,7 +41,7 @@ sudo -H pip3 install --upgrade pip
 To install all the necessary Python packages for LightTwinSVM, run the following command:
 
 ```
-pip3 install -r "requirments.txt" --user
+pip3 install -r "requirements.txt" --user
 ```
 
 ### Step 5: (For Linux users only)
